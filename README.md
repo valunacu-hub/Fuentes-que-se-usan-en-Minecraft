@@ -16,3 +16,5 @@ Esta trae el estándar de caracteres y ya no se encuentra
 En Minecraft/minecraft.net
 ## GNU Unifont Full
 Fuente de respaldo/reserva para un caracter no encontrado en Mojangles se sustituya. *Tambien cambian de fuente a los demás caracteres*
+## Minecraft Sixteen
+Es una Nueva variante

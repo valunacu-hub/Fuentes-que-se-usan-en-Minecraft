@@ -10,7 +10,6 @@ En el *texto de abajo/la edition* o en ***minecraft.net***
 Al poner los títulos a los mundos/servidores/**minecraft.net**
 ## Minecraft Seven Java
 Es una versión con muchos idiomas y está en java edition
-sus pesos están aquí https://www.dafont.com/minecraft-standard.font?text=M%26%231508%3B%26%231501%3B%26%231496%3B%26%231488%3B%26%234318%3B%26%234312%3B%26%234312%3B%26%234313%3B
 ## Minecraft Seven Bedrock
 Esta trae el estándar de caracteres y ya no se encuentra
 ## Noto Sans

@@ -20,3 +20,11 @@ Fuente de respaldo/reserva para un caracter no encontrado en Mojangles se sustit
 Es una Nueva variante
 ## Standard Galactic Alphabet
 Nueva variante del libro de encantamientos con pesos
+## Minecraft Ten Japanese
+Es la versión en japonés
+## Minecraft Ten Lowerscape
+Es la versión de Minecraft Ten con minúsculas
+## Minecraft Ten Education
+Es la versión de Education
+## Minecraft Legends
+Es la versión de leyendas

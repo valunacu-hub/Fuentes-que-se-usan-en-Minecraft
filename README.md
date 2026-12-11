@@ -18,3 +18,5 @@ En Minecraft/minecraft.net
 Fuente de respaldo/reserva para un caracter no encontrado en Mojangles se sustituya. *Tambien cambian de fuente a los demás caracteres*
 ## Minecraft Sixteen
 Es una Nueva variante
+## Standard Galactic Alphabet
+Nueva variante del libro de encantamientos con pesos
